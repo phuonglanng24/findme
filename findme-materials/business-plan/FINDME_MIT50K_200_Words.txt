@@ -1,0 +1,10 @@
+How FIND ME is technology-driven, profit-oriented, and creates meaningful social impact
+
+Technology-Driven Innovation
+FIND ME uses Google Gemini's vision-language model and AR surface tracking as core drivers, not just tools. The AI analyzes a lost item's photo, estimates its size, ranks likely hiding spots, and checks live camera frames during a scan. AR marks checked surfaces green, creating a new capability: guided search with coverage memory. No tags, no glasses, no pre-setup required.
+
+For-Profit Viability
+Adult children pay $8/month for the Care plan (localized to VND 49,000 in Vietnam). Care facilities pay $3 per resident monthly. AI cost per search is $0.003, yielding over 90% gross margin. Year-3 projected revenue is $1.36M with 53% profit margin. The free tier drives adoption; the paid tier adds unlimited searches and the weekly family note.
+
+Meaningful Social Impact
+Vietnam has no national dementia management system despite dementia prevalence reaching 9-23% among elderly populations. FIND ME reduces caregiver burden, preserves the dignity of people with memory loss, and strengthens family bonds. Parent and child build a shared home memory together with photos and voice notes. The weekly note turns a clinical symptom into a conversation starter, keeping families connected despite distance.

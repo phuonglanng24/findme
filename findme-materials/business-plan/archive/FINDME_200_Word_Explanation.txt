@@ -1,0 +1,7 @@
+How FIND ME is technology-driven, profit-oriented, and creates meaningful social impact
+
+FIND ME uses Google Gemini AI and AR surface tracking to solve a daily crisis for families affected by dementia: losing everyday objects. A vision-language model analyzes the lost item's photo, estimates its size, and ranks likely hiding spots. During a live camera scan, the AI checks frames every 2-3 seconds and alerts when it spots the item. AR marks checked surfaces green so the user never re-checks the same spot. No tags, no glasses, no pre-setup.
+
+Revenue comes from three streams: a family Care plan at $80/year paid by adult children, a B2B care-home license at $3 per resident per month, and an ADHD Personal plan at the same price. AI cost per search is approximately $0.003, giving a gross margin above 90%. Year-3 projected revenue is $1.36M with a 53% profit margin.
+
+The social impact centers on family connection. Parent and child build a shared home memory together, recording where things live with photos and voice notes. The child receives weekly patterns and conversation starters, turning a clinical symptom into a reason to stay close. Korea's 256 dementia relief centers serve as the distribution channel.

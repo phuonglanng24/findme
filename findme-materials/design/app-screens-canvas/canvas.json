@@ -1,0 +1,424 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "AlreadyChecked.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Already checked",
+      "w": 390,
+      "x": 1410,
+      "y": 3792
+    },
+    "Analyzing.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "AI analyzing",
+      "w": 390,
+      "x": 470,
+      "y": 2528
+    },
+    "Breathing.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Calm: breathing",
+      "w": 390,
+      "x": 1410,
+      "y": 2528
+    },
+    "CarePlan.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Care plan paywall",
+      "w": 390,
+      "x": 940,
+      "y": 7584
+    },
+    "CheckDone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Check complete",
+      "w": 390,
+      "x": 1410,
+      "y": 6320
+    },
+    "Circles.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Going in circles",
+      "w": 390,
+      "x": 1880,
+      "y": 3792
+    },
+    "DotsPair.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Dots: pair a sticker",
+      "w": 390,
+      "x": 470,
+      "y": 8848
+    },
+    "DotsScan.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Dots: found while scanning",
+      "w": 390,
+      "x": 940,
+      "y": 8848
+    },
+    "DotsShop.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Dots: get stickers",
+      "w": 390,
+      "x": 0,
+      "y": 8848
+    },
+    "EveningCheck.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Evening check scan",
+      "w": 390,
+      "x": 940,
+      "y": 6320
+    },
+    "Found.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Found it!",
+      "w": 390,
+      "x": 2820,
+      "y": 3792
+    },
+    "History.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "History",
+      "w": 390,
+      "x": 0,
+      "y": 7584
+    },
+    "Home.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Home",
+      "w": 390,
+      "x": 0,
+      "y": 1264
+    },
+    "ItemCard.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Item card + pick mode",
+      "w": 390,
+      "x": 940,
+      "y": 2528
+    },
+    "ItemDetail.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Item detail",
+      "w": 390,
+      "x": 940,
+      "y": 1264
+    },
+    "LockScreen.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Lock screen widgets",
+      "w": 390,
+      "x": 1880,
+      "y": 6320
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Splash",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "MyItems.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Your things",
+      "w": 390,
+      "x": 470,
+      "y": 1264
+    },
+    "NotFound.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Not found yet",
+      "w": 390,
+      "x": 0,
+      "y": 5056
+    },
+    "Notification.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Reminder notification",
+      "w": 390,
+      "x": 470,
+      "y": 6320
+    },
+    "PartialPopup.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Not checked thoroughly",
+      "w": 390,
+      "x": 940,
+      "y": 3792
+    },
+    "Permissions.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Permissions + privacy",
+      "w": 390,
+      "x": 1880,
+      "y": 0
+    },
+    "PossibleMatch.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Possible match",
+      "w": 390,
+      "x": 2350,
+      "y": 3792
+    },
+    "ProfileSetup.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Profile setup",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    },
+    "ReminderSettings.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Check-in settings",
+      "w": 390,
+      "x": 0,
+      "y": 6320
+    },
+    "Replace.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Truly lost + replace",
+      "w": 390,
+      "x": 470,
+      "y": 5056
+    },
+    "Retrace.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Calm: retrace + plan",
+      "w": 390,
+      "x": 1880,
+      "y": 2528
+    },
+    "ScanHUD.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Scanning + suggested spot",
+      "w": 390,
+      "x": 470,
+      "y": 3792
+    },
+    "ScanStart.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Mapping the room",
+      "w": 390,
+      "x": 0,
+      "y": 3792
+    },
+    "Settings.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Settings + privacy",
+      "w": 390,
+      "x": 470,
+      "y": 7584
+    },
+    "SignUp.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Sign up",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Summary.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Search summary",
+      "w": 390,
+      "x": 3290,
+      "y": 3792
+    },
+    "Welcome.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "Welcome",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "WhatLooking.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 40,
+      "title": "What are you looking for",
+      "w": 390,
+      "x": 0,
+      "y": 2528
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-09-30T00:56:34Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "row0": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "Onboarding",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "row1": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "Home and your things",
+      "w": 240,
+      "x": 0,
+      "y": 964
+    },
+    "row2": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "Starting a search",
+      "w": 240,
+      "x": 0,
+      "y": 2228
+    },
+    "row3": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "Scanning",
+      "w": 240,
+      "x": 0,
+      "y": 3492
+    },
+    "row4": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "When it's not found",
+      "w": 240,
+      "x": 0,
+      "y": 4756
+    },
+    "row5": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "Check-ins",
+      "w": 240,
+      "x": 0,
+      "y": 6020
+    },
+    "row6": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "History and settings",
+      "w": 240,
+      "x": 0,
+      "y": 7284
+    },
+    "row7": {
+      "kind": "title1",
+      "maxW": 3680,
+      "text": "Possible feature: FIND ME Dots",
+      "w": 240,
+      "x": 0,
+      "y": 8548
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Welcome.dc.html",
+    "SignUp.dc.html",
+    "ProfileSetup.dc.html",
+    "Permissions.dc.html",
+    "Home.dc.html",
+    "MyItems.dc.html",
+    "ItemDetail.dc.html",
+    "WhatLooking.dc.html",
+    "Analyzing.dc.html",
+    "ItemCard.dc.html",
+    "Breathing.dc.html",
+    "Retrace.dc.html",
+    "ScanStart.dc.html",
+    "ScanHUD.dc.html",
+    "PartialPopup.dc.html",
+    "AlreadyChecked.dc.html",
+    "Circles.dc.html",
+    "PossibleMatch.dc.html",
+    "Found.dc.html",
+    "Summary.dc.html",
+    "NotFound.dc.html",
+    "Replace.dc.html",
+    "ReminderSettings.dc.html",
+    "Notification.dc.html",
+    "EveningCheck.dc.html",
+    "CheckDone.dc.html",
+    "History.dc.html",
+    "Settings.dc.html",
+    "CarePlan.dc.html",
+    "LockScreen.dc.html",
+    "DotsShop.dc.html",
+    "DotsPair.dc.html",
+    "DotsScan.dc.html"
+  ],
+  "pages": [],
+  "title": "FIND ME! App Screens"
+}

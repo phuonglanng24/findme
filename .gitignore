@@ -118,3 +118,5 @@ InitTestScene*.unity*
 
 # FIND ME AI eval photos (Wikimedia Commons, re-downloadable; licences in licenses.json)
 /Docs/ai/eval/images/*.jpg
+Assets/Secrets/
+iOSBuild/

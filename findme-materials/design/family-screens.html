@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FIND ME — New Screens: Family Connection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --purple: #3A2E6B;
+  --purple-light: #655A8A;
+  --purple-bg: #FFF7FB;
+  --pink: #FF7EB6;
+  --pink-shadow: #D9559A;
+  --mint: #4FE3A8;
+  --mint-shadow: #26B07B;
+  --lavender: #C3B1FF;
+  --lavender-shadow: #9A84EA;
+  --yellow: #FFE45C;
+  --blue: #6CC4FF;
+  --border: #E4E0F7;
+  --white: #FFFFFF;
+  --orange: #FFA77A;
+}
+* { margin: 0; box-sizing: border-box; }
+body { font-family: 'Nunito', system-ui, sans-serif; color: var(--purple); background: #f0ecf5; display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; padding: 40px 20px; }
+.phone { width: 390px; height: 844px; position: relative; overflow: hidden; background: var(--purple-bg); border-radius: 40px; box-shadow: 0 8px 40px rgba(58,46,107,0.15); flex-shrink: 0; }
+.h { font-family: 'Fredoka', 'Nunito', system-ui, sans-serif; margin: 0; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; height: 56px; border-radius: 18px; font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600; font-size: 18px; text-decoration: none; border: none; cursor: pointer; width: 100%; color: var(--purple); }
+.bp { background: var(--pink); box-shadow: 0 5px 0 var(--pink-shadow); }
+.bm { background: var(--mint); box-shadow: 0 5px 0 var(--mint-shadow); }
+.bl { background: var(--lavender); box-shadow: 0 5px 0 var(--lavender-shadow); }
+.bw { background: var(--white); box-shadow: 0 5px 0 #D8D2EE; border: 2px solid var(--border); }
+.bd { background: var(--purple); color: var(--white); box-shadow: 0 5px 0 #1E1740; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--border); background: var(--white); font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 15px; color: var(--purple); }
+.chip.on { background: var(--purple); border-color: var(--purple); color: var(--white); }
+.back { width: 44px; height: 44px; border-radius: 14px; background: var(--white); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; color: var(--purple); text-decoration: none; }
+.card { padding: 14px 16px; border-radius: 22px; background: var(--white); border: 2px solid var(--border); }
+.inp { width: 100%; height: 52px; border-radius: 16px; border: 2px solid var(--border); background: var(--white); padding: 0 16px; font-family: 'Nunito', sans-serif; font-size: 16px; color: var(--purple); }
+.lbl { display: block; font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+.section-title { padding: 0 24px; display: flex; justify-content: space-between; align-items: baseline; }
+.nav { position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: var(--white); border-top: 2px solid var(--border); display: flex; justify-content: space-around; align-items: flex-start; padding-top: 10px; }
+.nav a { display: flex; flex-direction: column; align-items: center; gap: 2px; text-decoration: none; color: #8A80AE; font-weight: 700; font-size: 12px; width: 76px; }
+.nav a.on { color: var(--purple); font-weight: 800; }
+.nav a.on span { background: var(--border); }
+.nav span { width: 56px; height: 32px; border-radius: 999px; display: flex; align-items: center; justify-content: center; }
+.label-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 2px solid var(--border); font-size: 15px; }
+.label-row:last-child { border-bottom: none; }
+.screen-label { position: absolute; top: -32px; left: 0; font-family: 'Fredoka', sans-serif; font-size: 15px; font-weight: 600; color: var(--purple-light); }
+.phone-wrap { position: relative; padding-top: 36px; }
+</style>
+</head>
+<body>
+
+<!-- ========== SCREEN 1: Add a thing together ========== -->
+<div class="phone-wrap">
+<div class="screen-label">New: Add a thing together</div>
+<div class="phone">
+  <div style="position:absolute;top:20px;left:20px;right:20px;height:44px;display:flex;align-items:center;justify-content:space-between">
+    <a class="back" aria-label="Go back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <span class="h" style="font-size:17px;font-weight:600"></span>
+    <span style="min-width:44px"></span>
+  </div>
+
+  <div style="position:absolute;left:24px;right:24px;top:80px">
+    <h1 class="h" style="font-size:28px;font-weight:600;line-height:1.15">Add a thing<br>together</h1>
+    <p style="margin:8px 0 0;font-size:15px;color:var(--purple-light)">Sit with Dad and record where this thing lives — in his words.</p>
+
+    <!-- Photo area -->
+    <div style="margin-top:20px;height:160px;border-radius:24px;background:var(--lavender);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 5V3h8v2"/></svg>
+      <span class="h" style="font-size:17px;font-weight:600">Take a photo</span>
+      <span style="font-size:13px;color:var(--purple-light)">So the app knows what it looks like</span>
+    </div>
+
+    <!-- Usual place -->
+    <div style="margin-top:18px">
+      <label class="lbl">Where does it usually live?</label>
+      <input class="inp" placeholder="e.g. By the radio in the living room" readonly>
+    </div>
+
+    <!-- Voice note -->
+    <div style="margin-top:16px;padding:16px;border-radius:22px;background:var(--mint);display:flex;align-items:center;gap:14px">
+      <div style="width:52px;height:52px;border-radius:50%;background:var(--purple);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--white)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 00-3 3v6a3 3 0 006 0V5a3 3 0 00-3-3z"/><path d="M19 10v1a7 7 0 01-14 0v-1"/><path d="M12 18v4"/></svg>
+      </div>
+      <div>
+        <div class="h" style="font-size:17px;font-weight:600">Record a voice note</div>
+        <div style="font-size:14px">"I keep them by the radio because I listen to the news every morning"</div>
+      </div>
+    </div>
+
+    <!-- Who added -->
+    <div style="margin-top:16px;display:flex;gap:8px">
+      <span class="chip on">👨 Dad</span>
+      <span class="chip">👩 Jisoo</span>
+      <span class="chip">Together</span>
+    </div>
+  </div>
+
+  <div class="btn bp" style="position:absolute;left:24px;right:24px;bottom:104px;width:auto">Save this thing</div>
+  <div style="position:absolute;left:24px;right:24px;bottom:40px;text-align:center;font-size:14px;color:var(--purple-light)">Dad can see and edit this anytime</div>
+</div>
+</div>
+
+<!-- ========== SCREEN 2: Family note (weekly summary for the child) ========== -->
+<div class="phone-wrap">
+<div class="screen-label">New: Weekly family note</div>
+<div class="phone">
+  <div style="position:absolute;top:20px;left:20px;right:20px;height:44px;display:flex;align-items:center;justify-content:space-between">
+    <a class="back" aria-label="Go back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <span class="h" style="font-size:17px;font-weight:600">Family note</span>
+    <span style="min-width:44px"></span>
+  </div>
+
+  <div style="position:absolute;left:24px;right:24px;top:80px">
+    <div style="display:flex;align-items:center;gap:14px">
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--pink);display:flex;align-items:center;justify-content:center">
+        <svg width="56" height="70" viewBox="0 0 120 150" aria-hidden="true"><g transform="rotate(-8 60 75)"><rect x="49" y="78" width="24" height="80" rx="7" fill="var(--white)"/><circle cx="61" cy="55" r="44" fill="var(--white)"/><rect x="41" y="36" width="12" height="22" rx="6" fill="var(--purple)" transform="rotate(16 47 47)"/><rect x="66" y="42" width="12" height="22" rx="6" fill="var(--purple)" transform="rotate(16 72 53)"/></g></svg>
+      </div>
+      <div>
+        <h1 class="h" style="font-size:26px;font-weight:600">Dad's week</h1>
+        <div style="font-size:14px;color:var(--purple-light)">Sep 23 – Sep 29</div>
+      </div>
+    </div>
+
+    <!-- Stats row -->
+    <div style="margin-top:20px;display:flex;gap:10px">
+      <div style="flex:1;padding:14px 12px;border-radius:20px;background:var(--mint)">
+        <div class="h" style="font-size:24px;font-weight:600">3</div>
+        <div style="font-size:13px;font-weight:800">Searches</div>
+      </div>
+      <div style="flex:1;padding:14px 12px;border-radius:20px;background:var(--blue)">
+        <div class="h" style="font-size:24px;font-weight:600">2</div>
+        <div style="font-size:13px;font-weight:800">Found</div>
+      </div>
+      <div style="flex:1;padding:14px 12px;border-radius:20px;background:var(--yellow)">
+        <div class="h" style="font-size:24px;font-weight:600">5 min</div>
+        <div style="font-size:13px;font-weight:800">Avg time</div>
+      </div>
+    </div>
+
+    <!-- Pattern card -->
+    <div class="card" style="margin-top:16px">
+      <div class="h" style="font-size:17px;font-weight:600">📍 New pattern spotted</div>
+      <p style="margin:6px 0 0;font-size:15px;line-height:1.4">Dad's glasses ended up in the jacket pocket twice this week. Add it as a usual place?</p>
+      <div style="display:flex;gap:8px;margin-top:12px">
+        <div class="chip on">Yes, add it</div>
+        <div class="chip">Not now</div>
+      </div>
+    </div>
+
+    <!-- Voice note from setup -->
+    <div class="card" style="margin-top:12px;display:flex;align-items:center;gap:14px">
+      <div style="width:44px;height:44px;border-radius:14px;background:var(--lavender);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+      </div>
+      <div>
+        <div class="h" style="font-size:15px;font-weight:600">Dad's voice note</div>
+        <div style="font-size:14px;color:var(--purple-light)">"I keep them by the radio because I listen to the news every morning"</div>
+      </div>
+    </div>
+
+    <!-- Conversation starter -->
+    <div style="margin-top:16px;padding:16px;border-radius:22px;background:var(--purple);color:var(--white)">
+      <div style="font-size:13px;font-weight:800;color:var(--lavender)">💬 Conversation starter</div>
+      <p style="margin:6px 0 0;font-size:16px;line-height:1.4">Ask Dad about his morning news routine — he mentioned it when you set up his glasses together.</p>
+    </div>
+
+    <!-- Items overview -->
+    <div style="margin-top:16px">
+      <div class="h" style="font-size:17px;font-weight:600">This week's items</div>
+      <div style="margin-top:8px">
+        <div class="label-row"><span>🔑 Keys</span><span style="color:var(--purple-light)">Found · desk</span></div>
+        <div class="label-row"><span>👓 Glasses</span><span style="color:var(--purple-light)">Found · jacket</span></div>
+        <div class="label-row"><span>💊 Pill box</span><span style="color:var(--purple-light)">Not searched</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ========== SCREEN 3: Family home (child's view) ========== -->
+<div class="phone-wrap">
+<div class="screen-label">New: Family home (child's view)</div>
+<div class="phone">
+  <div style="position:absolute;top:24px;left:24px;right:24px;display:flex;align-items:center;justify-content:space-between">
+    <div>
+      <div style="font-size:15px;font-weight:700;color:var(--purple-light)">Family</div>
+      <h1 class="h" style="font-size:30px;font-weight:600">Dad's home</h1>
+    </div>
+    <div style="width:48px;height:48px;border-radius:50%;background:var(--pink);display:flex;align-items:center;justify-content:center" class="h"><span style="font-size:20px;font-weight:600">J</span></div>
+  </div>
+
+  <!-- Status banner -->
+  <div style="position:absolute;left:20px;right:20px;top:108px;padding:16px 18px;border-radius:22px;background:var(--mint);display:flex;align-items:center;gap:14px">
+    <div style="font-size:28px">✅</div>
+    <div>
+      <div class="h" style="font-size:17px;font-weight:600">All clear today</div>
+      <div style="font-size:14px">Dad found his keys this morning in 2 minutes</div>
+    </div>
+  </div>
+
+  <!-- New note badge -->
+  <div style="position:absolute;left:20px;right:20px;top:192px;padding:16px 18px;border-radius:22px;background:var(--purple);color:var(--white);display:flex;align-items:center;gap:14px">
+    <div style="width:44px;height:44px;border-radius:14px;background:var(--pink);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+    </div>
+    <div style="flex-grow:1">
+      <div class="h" style="font-size:17px;font-weight:600;color:var(--white)">New weekly note</div>
+      <div style="font-size:14px;color:var(--lavender)">3 searches, 2 found, 1 new pattern</div>
+    </div>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--white)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+  </div>
+
+  <!-- Dad's things -->
+  <div style="position:absolute;left:24px;right:24px;top:290px;display:flex;justify-content:space-between;align-items:baseline">
+    <h2 class="h" style="font-size:21px;font-weight:600">Dad's things</h2>
+    <span style="font-weight:800;font-size:15px;color:var(--purple)">See all</span>
+  </div>
+  <div style="position:absolute;left:24px;top:328px;display:flex;gap:12px;width:420px">
+    <div style="flex-shrink:0;width:132px;padding:14px;border-radius:22px;background:var(--white);border:2px solid var(--border)">
+      <span style="width:44px;height:44px;border-radius:14px;background:var(--pink);display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg></span>
+      <div class="h" style="font-size:17px;font-weight:600;margin-top:10px">Keys</div>
+      <div style="font-size:13px;color:var(--purple-light);margin-top:2px">Desk, 23:10</div>
+      <div style="font-size:12px;color:var(--mint-shadow);margin-top:4px;font-weight:700">✓ Found today</div>
+    </div>
+    <div style="flex-shrink:0;width:132px;padding:14px;border-radius:22px;background:var(--white);border:2px solid var(--border)">
+      <span style="width:44px;height:44px;border-radius:14px;background:var(--blue);display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="14" r="3.5"/><circle cx="17" cy="14" r="3.5"/><path d="M10.5 14h3M3.5 13L5 7M20.5 13L19 7"/></svg></span>
+      <div class="h" style="font-size:17px;font-weight:600;margin-top:10px">Glasses</div>
+      <div style="font-size:13px;color:var(--purple-light);margin-top:2px">Radio, 08:40</div>
+      <div style="font-size:12px;color:var(--purple-light);margin-top:4px">🎙️ Voice note</div>
+    </div>
+    <div style="flex-shrink:0;width:132px;padding:14px;border-radius:22px;background:var(--white);border:2px solid var(--border)">
+      <span style="width:44px;height:44px;border-radius:14px;background:var(--mint);display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="8" rx="4"/><path d="M12 8v8"/></svg></span>
+      <div class="h" style="font-size:17px;font-weight:600;margin-top:10px">Pill box</div>
+      <div style="font-size:13px;color:var(--purple-light);margin-top:2px">Kitchen, 09:00</div>
+    </div>
+  </div>
+
+  <!-- Live search alert -->
+  <div style="position:absolute;left:20px;right:20px;top:510px;padding:16px 18px;border-radius:22px;background:var(--yellow);display:flex;align-items:center;gap:14px">
+    <div style="font-size:28px">🔍</div>
+    <div style="flex-grow:1">
+      <div class="h" style="font-size:17px;font-weight:600">Dad is searching now</div>
+      <div style="font-size:14px">Looking for: glasses · 1 min</div>
+    </div>
+    <div class="chip on" style="font-size:13px;padding:0 12px;height:34px">Help</div>
+  </div>
+
+  <!-- Conversation starters -->
+  <div style="position:absolute;left:24px;right:24px;top:594px">
+    <h2 class="h" style="font-size:21px;font-weight:600">Talk about</h2>
+    <div class="card" style="margin-top:10px;display:flex;align-items:center;gap:12px">
+      <div style="font-size:24px">📻</div>
+      <div>
+        <div style="font-size:15px;line-height:1.35">Ask Dad about his morning news routine</div>
+        <div style="font-size:13px;color:var(--purple-light)">From his glasses voice note</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:8px;display:flex;align-items:center;gap:12px">
+      <div style="font-size:24px">🧥</div>
+      <div>
+        <div style="font-size:15px;line-height:1.35">His keys ended up in the jacket twice</div>
+        <div style="font-size:13px;color:var(--purple-light)">New pattern this week</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <a href="#"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></span>Home</a>
+    <a href="#"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span>Things</a>
+    <a href="#" class="on"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4-4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></span>Family</a>
+    <a href="#"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></span>Settings</a>
+  </nav>
+</div>
+</div>
+
+</body>
+</html>
